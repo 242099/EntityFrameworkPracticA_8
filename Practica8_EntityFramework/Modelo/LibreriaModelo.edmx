@@ -1,0 +1,268 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+      <Schema Namespace="bibliotecaModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="autor">
+          <Key>
+            <PropertyRef Name="idautor" />
+          </Key>
+          <Property Name="idautor" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombre" Type="varchar" MaxLength="30" Nullable="false" />
+          <Property Name="apellido1" Type="varchar" MaxLength="30" Nullable="false" />
+          <Property Name="apellido2" Type="varchar" MaxLength="30" />
+          <Property Name="nacionalidad" Type="varchar" MaxLength="25" />
+        </EntityType>
+        <EntityType Name="editorial">
+          <Key>
+            <PropertyRef Name="ideditorial" />
+          </Key>
+          <Property Name="ideditorial" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombre_editrial" Type="varchar" MaxLength="30" Nullable="false" />
+        </EntityType>
+        <EntityType Name="genero">
+          <Key>
+            <PropertyRef Name="idgenero" />
+          </Key>
+          <Property Name="idgenero" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="nombre_genero" Type="varchar" MaxLength="25" Nullable="false" />
+        </EntityType>
+        <EntityType Name="libro">
+          <Key>
+            <PropertyRef Name="isbn" />
+          </Key>
+          <Property Name="isbn" Type="varchar" MaxLength="20" Nullable="false" />
+          <Property Name="titulo" Type="varchar" MaxLength="45" />
+          <Property Name="id_autor" Type="int" Nullable="false" />
+          <Property Name="id_genero" Type="int" Nullable="false" />
+          <Property Name="id_editorial" Type="int" Nullable="false" />
+          <Property Name="edicion" Type="int" />
+          <Property Name="año_edicion" Type="int" />
+        </EntityType>
+        <Association Name="FK_Autor">
+          <End Role="autor" Type="Self.autor" Multiplicity="1" />
+          <End Role="libro" Type="Self.libro" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="autor">
+              <PropertyRef Name="idautor" />
+            </Principal>
+            <Dependent Role="libro">
+              <PropertyRef Name="id_autor" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Editorial">
+          <End Role="editorial" Type="Self.editorial" Multiplicity="1" />
+          <End Role="libro" Type="Self.libro" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="editorial">
+              <PropertyRef Name="ideditorial" />
+            </Principal>
+            <Dependent Role="libro">
+              <PropertyRef Name="id_editorial" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Genero">
+          <End Role="genero" Type="Self.genero" Multiplicity="1" />
+          <End Role="libro" Type="Self.libro" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="genero">
+              <PropertyRef Name="idgenero" />
+            </Principal>
+            <Dependent Role="libro">
+              <PropertyRef Name="id_genero" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="bibliotecaModelStoreContainer">
+          <EntitySet Name="autor" EntityType="Self.autor" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="editorial" EntityType="Self.editorial" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="genero" EntityType="Self.genero" Schema="dbo" store:Type="Tables" />
+          <EntitySet Name="libro" EntityType="Self.libro" Schema="dbo" store:Type="Tables" />
+          <AssociationSet Name="FK_Autor" Association="Self.FK_Autor">
+            <End Role="autor" EntitySet="autor" />
+            <End Role="libro" EntitySet="libro" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Editorial" Association="Self.FK_Editorial">
+            <End Role="editorial" EntitySet="editorial" />
+            <End Role="libro" EntitySet="libro" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Genero" Association="Self.FK_Genero">
+            <End Role="genero" EntitySet="genero" />
+            <End Role="libro" EntitySet="libro" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="bibliotecaModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="autor">
+          <Key>
+            <PropertyRef Name="idautor" />
+          </Key>
+          <Property Name="idautor" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombre" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="apellido1" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="apellido2" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+          <Property Name="nacionalidad" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+          <NavigationProperty Name="libroes" Relationship="Self.FK_Autor" FromRole="autor" ToRole="libro" />
+        </EntityType>
+        <EntityType Name="editorial">
+          <Key>
+            <PropertyRef Name="ideditorial" />
+          </Key>
+          <Property Name="ideditorial" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombre_editrial" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+          <NavigationProperty Name="libroes" Relationship="Self.FK_Editorial" FromRole="editorial" ToRole="libro" />
+        </EntityType>
+        <EntityType Name="genero">
+          <Key>
+            <PropertyRef Name="idgenero" />
+          </Key>
+          <Property Name="idgenero" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="nombre_genero" Type="String" MaxLength="25" FixedLength="false" Unicode="false" Nullable="false" />
+          <NavigationProperty Name="libroes" Relationship="Self.FK_Genero" FromRole="genero" ToRole="libro" />
+        </EntityType>
+        <EntityType Name="libro">
+          <Key>
+            <PropertyRef Name="isbn" />
+          </Key>
+          <Property Name="isbn" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+          <Property Name="titulo" Type="String" MaxLength="45" FixedLength="false" Unicode="false" />
+          <Property Name="id_autor" Type="Int32" Nullable="false" />
+          <Property Name="id_genero" Type="Int32" Nullable="false" />
+          <Property Name="id_editorial" Type="Int32" Nullable="false" />
+          <Property Name="edicion" Type="Int32" />
+          <Property Name="año_edicion" Type="Int32" />
+          <NavigationProperty Name="autor" Relationship="Self.FK_Autor" FromRole="libro" ToRole="autor" />
+          <NavigationProperty Name="editorial" Relationship="Self.FK_Editorial" FromRole="libro" ToRole="editorial" />
+          <NavigationProperty Name="genero" Relationship="Self.FK_Genero" FromRole="libro" ToRole="genero" />
+        </EntityType>
+        <Association Name="FK_Autor">
+          <End Role="autor" Type="Self.autor" Multiplicity="1" />
+          <End Role="libro" Type="Self.libro" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="autor">
+              <PropertyRef Name="idautor" />
+            </Principal>
+            <Dependent Role="libro">
+              <PropertyRef Name="id_autor" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Editorial">
+          <End Role="editorial" Type="Self.editorial" Multiplicity="1" />
+          <End Role="libro" Type="Self.libro" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="editorial">
+              <PropertyRef Name="ideditorial" />
+            </Principal>
+            <Dependent Role="libro">
+              <PropertyRef Name="id_editorial" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <Association Name="FK_Genero">
+          <End Role="genero" Type="Self.genero" Multiplicity="1" />
+          <End Role="libro" Type="Self.libro" Multiplicity="*" />
+          <ReferentialConstraint>
+            <Principal Role="genero">
+              <PropertyRef Name="idgenero" />
+            </Principal>
+            <Dependent Role="libro">
+              <PropertyRef Name="id_genero" />
+            </Dependent>
+          </ReferentialConstraint>
+        </Association>
+        <EntityContainer Name="bibliotecaEntities1" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="autors" EntityType="Self.autor" />
+          <EntitySet Name="editorials" EntityType="Self.editorial" />
+          <EntitySet Name="generoes" EntityType="Self.genero" />
+          <EntitySet Name="libroes" EntityType="Self.libro" />
+          <AssociationSet Name="FK_Autor" Association="Self.FK_Autor">
+            <End Role="autor" EntitySet="autors" />
+            <End Role="libro" EntitySet="libroes" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Editorial" Association="Self.FK_Editorial">
+            <End Role="editorial" EntitySet="editorials" />
+            <End Role="libro" EntitySet="libroes" />
+          </AssociationSet>
+          <AssociationSet Name="FK_Genero" Association="Self.FK_Genero">
+            <End Role="genero" EntitySet="generoes" />
+            <End Role="libro" EntitySet="libroes" />
+          </AssociationSet>
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="bibliotecaModelStoreContainer" CdmEntityContainer="bibliotecaEntities1">
+          <EntitySetMapping Name="autors">
+            <EntityTypeMapping TypeName="bibliotecaModel.autor">
+              <MappingFragment StoreEntitySet="autor">
+                <ScalarProperty Name="idautor" ColumnName="idautor" />
+                <ScalarProperty Name="nombre" ColumnName="nombre" />
+                <ScalarProperty Name="apellido1" ColumnName="apellido1" />
+                <ScalarProperty Name="apellido2" ColumnName="apellido2" />
+                <ScalarProperty Name="nacionalidad" ColumnName="nacionalidad" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="editorials">
+            <EntityTypeMapping TypeName="bibliotecaModel.editorial">
+              <MappingFragment StoreEntitySet="editorial">
+                <ScalarProperty Name="ideditorial" ColumnName="ideditorial" />
+                <ScalarProperty Name="nombre_editrial" ColumnName="nombre_editrial" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="generoes">
+            <EntityTypeMapping TypeName="bibliotecaModel.genero">
+              <MappingFragment StoreEntitySet="genero">
+                <ScalarProperty Name="idgenero" ColumnName="idgenero" />
+                <ScalarProperty Name="nombre_genero" ColumnName="nombre_genero" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+          <EntitySetMapping Name="libroes">
+            <EntityTypeMapping TypeName="bibliotecaModel.libro">
+              <MappingFragment StoreEntitySet="libro">
+                <ScalarProperty Name="isbn" ColumnName="isbn" />
+                <ScalarProperty Name="titulo" ColumnName="titulo" />
+                <ScalarProperty Name="id_autor" ColumnName="id_autor" />
+                <ScalarProperty Name="id_genero" ColumnName="id_genero" />
+                <ScalarProperty Name="id_editorial" ColumnName="id_editorial" />
+                <ScalarProperty Name="edicion" ColumnName="edicion" />
+                <ScalarProperty Name="año_edicion" ColumnName="año_edicion" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="true" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Ninguno" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

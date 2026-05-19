@@ -1,0 +1,49 @@
+﻿<UserControl
+    x:Class="Practica8_EntityFramework.Vistas.VistaLibros"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Practica8_EntityFramework.Vistas"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Width="802"
+    d:DesignHeight="450"
+    mc:Ignorable="d">
+
+    <DataGrid
+        Name="dg"
+        Margin="10,10,-186,10"
+        AutoGenerateColumns="False"
+        IsReadOnly="True">
+        <DataGrid.Columns>
+            <DataGridTextColumn
+                Width="100"
+                Binding="{Binding isbn}"
+                Header="ISBN" />
+            <DataGridTextColumn
+                Width="180"
+                Binding="{Binding titulo}"
+                Header="Título" />
+            <DataGridTextColumn
+                Width="70"
+                Binding="{Binding id_autor}"
+                Header="Autor (ID)" />
+            <DataGridTextColumn
+                Width="60"
+                Binding="{Binding edicion}"
+                Header="Edición" />
+            <DataGridTextColumn
+                Width="80"
+                Binding="{Binding año_edicion}"
+                Header="Año Edición" />
+            <DataGridTextColumn
+                Width="80"
+                Binding="{Binding id_genero}"
+                Header="Género (ID)" />
+            <DataGridTextColumn
+                Width="80"
+                Binding="{Binding id_editorial}"
+                Header="Editorial (ID)" />
+        </DataGrid.Columns>
+    </DataGrid>
+
+</UserControl>

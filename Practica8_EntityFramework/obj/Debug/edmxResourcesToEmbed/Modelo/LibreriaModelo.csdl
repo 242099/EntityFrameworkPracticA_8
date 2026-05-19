@@ -1,0 +1,99 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="bibliotecaModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="autor">
+    <Key>
+      <PropertyRef Name="idautor" />
+    </Key>
+    <Property Name="idautor" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="nombre" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="apellido1" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="apellido2" Type="String" MaxLength="30" FixedLength="false" Unicode="false" />
+    <Property Name="nacionalidad" Type="String" MaxLength="25" FixedLength="false" Unicode="false" />
+    <NavigationProperty Name="libroes" Relationship="Self.FK_Autor" FromRole="autor" ToRole="libro" />
+  </EntityType>
+  <EntityType Name="editorial">
+    <Key>
+      <PropertyRef Name="ideditorial" />
+    </Key>
+    <Property Name="ideditorial" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="nombre_editrial" Type="String" MaxLength="30" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="libroes" Relationship="Self.FK_Editorial" FromRole="editorial" ToRole="libro" />
+  </EntityType>
+  <EntityType Name="genero">
+    <Key>
+      <PropertyRef Name="idgenero" />
+    </Key>
+    <Property Name="idgenero" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="nombre_genero" Type="String" MaxLength="25" FixedLength="false" Unicode="false" Nullable="false" />
+    <NavigationProperty Name="libroes" Relationship="Self.FK_Genero" FromRole="genero" ToRole="libro" />
+  </EntityType>
+  <EntityType Name="libro">
+    <Key>
+      <PropertyRef Name="isbn" />
+    </Key>
+    <Property Name="isbn" Type="String" MaxLength="20" FixedLength="false" Unicode="false" Nullable="false" />
+    <Property Name="titulo" Type="String" MaxLength="45" FixedLength="false" Unicode="false" />
+    <Property Name="id_autor" Type="Int32" Nullable="false" />
+    <Property Name="id_genero" Type="Int32" Nullable="false" />
+    <Property Name="id_editorial" Type="Int32" Nullable="false" />
+    <Property Name="edicion" Type="Int32" />
+    <Property Name="año_edicion" Type="Int32" />
+    <NavigationProperty Name="autor" Relationship="Self.FK_Autor" FromRole="libro" ToRole="autor" />
+    <NavigationProperty Name="editorial" Relationship="Self.FK_Editorial" FromRole="libro" ToRole="editorial" />
+    <NavigationProperty Name="genero" Relationship="Self.FK_Genero" FromRole="libro" ToRole="genero" />
+  </EntityType>
+  <Association Name="FK_Autor">
+    <End Role="autor" Type="Self.autor" Multiplicity="1" />
+    <End Role="libro" Type="Self.libro" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="autor">
+        <PropertyRef Name="idautor" />
+      </Principal>
+      <Dependent Role="libro">
+        <PropertyRef Name="id_autor" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Editorial">
+    <End Role="editorial" Type="Self.editorial" Multiplicity="1" />
+    <End Role="libro" Type="Self.libro" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="editorial">
+        <PropertyRef Name="ideditorial" />
+      </Principal>
+      <Dependent Role="libro">
+        <PropertyRef Name="id_editorial" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Genero">
+    <End Role="genero" Type="Self.genero" Multiplicity="1" />
+    <End Role="libro" Type="Self.libro" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="genero">
+        <PropertyRef Name="idgenero" />
+      </Principal>
+      <Dependent Role="libro">
+        <PropertyRef Name="id_genero" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="bibliotecaEntities1" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="autors" EntityType="Self.autor" />
+    <EntitySet Name="editorials" EntityType="Self.editorial" />
+    <EntitySet Name="generoes" EntityType="Self.genero" />
+    <EntitySet Name="libroes" EntityType="Self.libro" />
+    <AssociationSet Name="FK_Autor" Association="Self.FK_Autor">
+      <End Role="autor" EntitySet="autors" />
+      <End Role="libro" EntitySet="libroes" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Editorial" Association="Self.FK_Editorial">
+      <End Role="editorial" EntitySet="editorials" />
+      <End Role="libro" EntitySet="libroes" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Genero" Association="Self.FK_Genero">
+      <End Role="genero" EntitySet="generoes" />
+      <End Role="libro" EntitySet="libroes" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

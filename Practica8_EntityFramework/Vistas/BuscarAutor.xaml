@@ -1,0 +1,87 @@
+﻿<UserControl
+    x:Class="Practica8_EntityFramework.Vistas.BuscarAutor"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Practica8_EntityFramework.Vistas"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    d:DesignHeight="450"
+    d:DesignWidth="600"
+    Background="White"
+    mc:Ignorable="d">
+    <Grid>
+        <Label
+            Margin="40,30,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="Nombre o Apellido:" />
+        <TextBox
+            x:Name="buscaTxt"
+            Width="200"
+            Height="22"
+            Margin="160,34,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top" />
+        <Button
+            x:Name="buscaBtn"
+            Width="80"
+            Height="25"
+            Margin="380,34,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="buscar"
+            Content="Buscar" />
+
+        <DataGrid
+            x:Name="dgAutor"
+            Margin="20,80,20,80"
+            AutoGenerateColumns="False"
+            IsReadOnly="False"
+            SelectionChanged="dgAutor_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn
+                    Width="50"
+                    Binding="{Binding idautor}"
+                    Header="ID"
+                    IsReadOnly="True" />
+                <DataGridTextColumn
+                    Width="130"
+                    Binding="{Binding nombre}"
+                    Header="Nombre" />
+                <DataGridTextColumn
+                    Width="130"
+                    Binding="{Binding apellido1}"
+                    Header="Primer Apellido" />
+                <DataGridTextColumn
+                    Width="130"
+                    Binding="{Binding apellido2}"
+                    Header="Segundo Apellido" />
+                <DataGridTextColumn
+                    Width="100"
+                    Binding="{Binding nacionalidad}"
+                    Header="Nacionalidad" />
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <Button
+            x:Name="btnModif"
+            Width="100"
+            Height="40"
+            Margin="-120,0,0,20"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Bottom"
+            Click="modificar"
+            Content="Actualizar"
+            FontWeight="Bold" />
+        <Button
+            x:Name="btnElim"
+            Width="100"
+            Height="40"
+            Margin="120,0,0,20"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Bottom"
+            Click="eliminar"
+            Content="Eliminar fila"
+            FontWeight="Bold" />
+    </Grid>
+</UserControl>

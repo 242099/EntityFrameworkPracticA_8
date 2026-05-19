@@ -1,0 +1,95 @@
+﻿<UserControl
+    x:Class="Practica8_EntityFramework.Vistas.BuscarLibro"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Practica8_EntityFramework.Vistas"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    d:DesignHeight="450"
+    d:DesignWidth="650"
+    Background="White"
+    mc:Ignorable="d">
+    <Grid>
+        <Label
+            Margin="40,30,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="Título del libro:" />
+        <TextBox
+            x:Name="buscaTxt"
+            Width="200"
+            Height="22"
+            Margin="140,34,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top" />
+        <Button
+            x:Name="buscaBtn"
+            Width="80"
+            Height="25"
+            Margin="360,34,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="buscaBtn_Click"
+            Content="Buscar" />
+
+        <DataGrid
+            x:Name="dgLibros"
+            Margin="20,80,20,80"
+            AutoGenerateColumns="False"
+            IsReadOnly="False"
+            SelectionChanged="dgLibros_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn
+                    Width="100"
+                    Binding="{Binding isbn}"
+                    Header="ISBN"
+                    IsReadOnly="True" />
+                <DataGridTextColumn
+                    Width="180"
+                    Binding="{Binding titulo}"
+                    Header="Título" />
+                <DataGridTextColumn
+                    Width="60"
+                    Binding="{Binding edicion}"
+                    Header="Edición" />
+                <DataGridTextColumn
+                    Width="60"
+                    Binding="{Binding año_edicion}"
+                    Header="Año" />
+                <DataGridTextColumn
+                    Width="70"
+                    Binding="{Binding id_autor}"
+                    Header="Autor (ID)" />
+                <DataGridTextColumn
+                    Width="70"
+                    Binding="{Binding id_editorial}"
+                    Header="Edit. (ID)" />
+                <DataGridTextColumn
+                    Width="70"
+                    Binding="{Binding id_genero}"
+                    Header="Género (ID)" />
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <Button
+            x:Name="btnModif"
+            Width="100"
+            Height="40"
+            Margin="-120,0,0,20"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Bottom"
+            Click="modificar"
+            Content="Actualizar"
+            FontWeight="Bold" />
+        <Button
+            x:Name="btnElim"
+            Width="100"
+            Height="40"
+            Margin="120,0,0,20"
+            HorizontalAlignment="Center"
+            VerticalAlignment="Bottom"
+            Click="eliminar"
+            Content="Eliminar fila"
+            FontWeight="Bold" />
+    </Grid>
+</UserControl>

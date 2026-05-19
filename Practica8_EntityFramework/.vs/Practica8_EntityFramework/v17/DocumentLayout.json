@@ -1,0 +1,274 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\agregarautor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\agregarautor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\modelo\\libreriamodelo.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:modelo\\libreriamodelo.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\vistasgeneros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\vistasgeneros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\vistalibros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\vistalibros.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\vistaeditoriales.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\vistaeditoriales.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\vistaautores.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\vistaautores.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\vistaautores.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\vistaautores.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\agregarautor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\agregarautor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\modelo\\libreriamodelo.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:modelo\\libreriamodelo.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\agregareditorial.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\agregareditorial.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\agregareditorial.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\agregareditorial.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\agregargenero.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\agregargenero.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|d:\\visual studio proyects\\source\\repos\\practica8_entityframework\\vistas\\agregargenero.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{9534C448-1C00-4BF6-871E-AF0E1FCD0EB9}|Practica8_EntityFramework.csproj|solutionrelative:vistas\\agregargenero.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgregarAutor.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarAutor.xaml",
+              "RelativeDocumentMoniker": "Vistas\\AgregarAutor.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarAutor.xaml",
+              "RelativeToolTip": "Vistas\\AgregarAutor.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T04:41:12.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VistasGeneros.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistasGeneros.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\VistasGeneros.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistasGeneros.xaml.cs",
+              "RelativeToolTip": "Vistas\\VistasGeneros.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:38:34.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "VistaLibros.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistaLibros.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\VistaLibros.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistaLibros.xaml.cs",
+              "RelativeToolTip": "Vistas\\VistaLibros.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:38:31.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "VistaEditoriales.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistaEditoriales.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\VistaEditoriales.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistaEditoriales.xaml.cs",
+              "RelativeToolTip": "Vistas\\VistaEditoriales.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:38:27.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VistaAutores.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistaAutores.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\VistaAutores.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistaAutores.xaml.cs",
+              "RelativeToolTip": "Vistas\\VistaAutores.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:38:16.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VistaAutores.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistaAutores.xaml",
+              "RelativeDocumentMoniker": "Vistas\\VistaAutores.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\VistaAutores.xaml",
+              "RelativeToolTip": "Vistas\\VistaAutores.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T04:38:13.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AgregarAutor.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarAutor.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\AgregarAutor.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarAutor.xaml.cs",
+              "RelativeToolTip": "Vistas\\AgregarAutor.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAcwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:38:04.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "LibreriaModelo.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Modelo\\LibreriaModelo.edmx",
+              "RelativeDocumentMoniker": "Modelo\\LibreriaModelo.edmx",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Modelo\\LibreriaModelo.edmx [Diagram1]",
+              "RelativeToolTip": "Modelo\\LibreriaModelo.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2026-05-19T04:36:35.802Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LibreriaModelo.Context.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Modelo\\LibreriaModelo.Context.cs",
+              "RelativeDocumentMoniker": "Modelo\\LibreriaModelo.Context.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Modelo\\LibreriaModelo.Context.cs",
+              "RelativeToolTip": "Modelo\\LibreriaModelo.Context.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwBEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:35:47.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "App.config",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-19T04:33:27.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "packages.config",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\packages.config",
+              "RelativeDocumentMoniker": "packages.config",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\packages.config",
+              "RelativeToolTip": "packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-19T04:33:22.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AgregarEditorial.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarEditorial.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\AgregarEditorial.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarEditorial.xaml.cs",
+              "RelativeToolTip": "Vistas\\AgregarEditorial.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:31:40.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AgregarEditorial.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarEditorial.xaml",
+              "RelativeDocumentMoniker": "Vistas\\AgregarEditorial.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarEditorial.xaml",
+              "RelativeToolTip": "Vistas\\AgregarEditorial.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T04:31:37.087Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AgregarGenero.xaml.cs",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarGenero.xaml.cs",
+              "RelativeDocumentMoniker": "Vistas\\AgregarGenero.xaml.cs",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarGenero.xaml.cs",
+              "RelativeToolTip": "Vistas\\AgregarGenero.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA0wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T04:31:26.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AgregarGenero.xaml",
+              "DocumentMoniker": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarGenero.xaml",
+              "RelativeDocumentMoniker": "Vistas\\AgregarGenero.xaml",
+              "ToolTip": "D:\\Visual Studio proyects\\source\\repos\\Practica8_EntityFramework\\Vistas\\AgregarGenero.xaml",
+              "RelativeToolTip": "Vistas\\AgregarGenero.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T04:31:21.277Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

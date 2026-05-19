@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="bibliotecaModelStoreContainer" CdmEntityContainer="bibliotecaEntities1">
+    <EntitySetMapping Name="autors">
+      <EntityTypeMapping TypeName="bibliotecaModel.autor">
+        <MappingFragment StoreEntitySet="autor">
+          <ScalarProperty Name="idautor" ColumnName="idautor" />
+          <ScalarProperty Name="nombre" ColumnName="nombre" />
+          <ScalarProperty Name="apellido1" ColumnName="apellido1" />
+          <ScalarProperty Name="apellido2" ColumnName="apellido2" />
+          <ScalarProperty Name="nacionalidad" ColumnName="nacionalidad" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="editorials">
+      <EntityTypeMapping TypeName="bibliotecaModel.editorial">
+        <MappingFragment StoreEntitySet="editorial">
+          <ScalarProperty Name="ideditorial" ColumnName="ideditorial" />
+          <ScalarProperty Name="nombre_editrial" ColumnName="nombre_editrial" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="generoes">
+      <EntityTypeMapping TypeName="bibliotecaModel.genero">
+        <MappingFragment StoreEntitySet="genero">
+          <ScalarProperty Name="idgenero" ColumnName="idgenero" />
+          <ScalarProperty Name="nombre_genero" ColumnName="nombre_genero" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="libroes">
+      <EntityTypeMapping TypeName="bibliotecaModel.libro">
+        <MappingFragment StoreEntitySet="libro">
+          <ScalarProperty Name="isbn" ColumnName="isbn" />
+          <ScalarProperty Name="titulo" ColumnName="titulo" />
+          <ScalarProperty Name="id_autor" ColumnName="id_autor" />
+          <ScalarProperty Name="id_genero" ColumnName="id_genero" />
+          <ScalarProperty Name="id_editorial" ColumnName="id_editorial" />
+          <ScalarProperty Name="edicion" ColumnName="edicion" />
+          <ScalarProperty Name="año_edicion" ColumnName="año_edicion" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

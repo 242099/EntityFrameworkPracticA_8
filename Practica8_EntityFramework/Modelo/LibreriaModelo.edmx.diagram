@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="a52ec9b033834a459abde54f2c621ce9" Name="Diagram1" ZoomLevel="82">
+        <EntityTypeShape EntityType="bibliotecaModel.autor" Width="1.5" PointX="4.5" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="bibliotecaModel.editorial" Width="1.5" PointX="3.75" PointY="5.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="bibliotecaModel.genero" Width="1.5" PointX="5.875" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="bibliotecaModel.libro" Width="1.5" PointX="6.875" PointY="2.875" IsExpanded="true" />
+        <AssociationConnector Association="bibliotecaModel.FK_Autor" ManuallyRouted="false" />
+        <AssociationConnector Association="bibliotecaModel.FK_Editorial" ManuallyRouted="false" />
+        <AssociationConnector Association="bibliotecaModel.FK_Genero" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

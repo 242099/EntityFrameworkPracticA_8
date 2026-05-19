@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="bibliotecaModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="autor">
+    <Key>
+      <PropertyRef Name="idautor" />
+    </Key>
+    <Property Name="idautor" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="nombre" Type="varchar" MaxLength="30" Nullable="false" />
+    <Property Name="apellido1" Type="varchar" MaxLength="30" Nullable="false" />
+    <Property Name="apellido2" Type="varchar" MaxLength="30" />
+    <Property Name="nacionalidad" Type="varchar" MaxLength="25" />
+  </EntityType>
+  <EntityType Name="editorial">
+    <Key>
+      <PropertyRef Name="ideditorial" />
+    </Key>
+    <Property Name="ideditorial" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="nombre_editrial" Type="varchar" MaxLength="30" Nullable="false" />
+  </EntityType>
+  <EntityType Name="genero">
+    <Key>
+      <PropertyRef Name="idgenero" />
+    </Key>
+    <Property Name="idgenero" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="nombre_genero" Type="varchar" MaxLength="25" Nullable="false" />
+  </EntityType>
+  <EntityType Name="libro">
+    <Key>
+      <PropertyRef Name="isbn" />
+    </Key>
+    <Property Name="isbn" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="titulo" Type="varchar" MaxLength="45" />
+    <Property Name="id_autor" Type="int" Nullable="false" />
+    <Property Name="id_genero" Type="int" Nullable="false" />
+    <Property Name="id_editorial" Type="int" Nullable="false" />
+    <Property Name="edicion" Type="int" />
+    <Property Name="año_edicion" Type="int" />
+  </EntityType>
+  <Association Name="FK_Autor">
+    <End Role="autor" Type="Self.autor" Multiplicity="1" />
+    <End Role="libro" Type="Self.libro" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="autor">
+        <PropertyRef Name="idautor" />
+      </Principal>
+      <Dependent Role="libro">
+        <PropertyRef Name="id_autor" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Editorial">
+    <End Role="editorial" Type="Self.editorial" Multiplicity="1" />
+    <End Role="libro" Type="Self.libro" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="editorial">
+        <PropertyRef Name="ideditorial" />
+      </Principal>
+      <Dependent Role="libro">
+        <PropertyRef Name="id_editorial" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Genero">
+    <End Role="genero" Type="Self.genero" Multiplicity="1" />
+    <End Role="libro" Type="Self.libro" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="genero">
+        <PropertyRef Name="idgenero" />
+      </Principal>
+      <Dependent Role="libro">
+        <PropertyRef Name="id_genero" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="bibliotecaModelStoreContainer">
+    <EntitySet Name="autor" EntityType="Self.autor" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="editorial" EntityType="Self.editorial" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="genero" EntityType="Self.genero" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="libro" EntityType="Self.libro" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK_Autor" Association="Self.FK_Autor">
+      <End Role="autor" EntitySet="autor" />
+      <End Role="libro" EntitySet="libro" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Editorial" Association="Self.FK_Editorial">
+      <End Role="editorial" EntitySet="editorial" />
+      <End Role="libro" EntitySet="libro" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Genero" Association="Self.FK_Genero">
+      <End Role="genero" EntitySet="genero" />
+      <End Role="libro" EntitySet="libro" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,52 @@
+﻿<UserControl
+    x:Class="Practica8_EntityFramework.Vistas.BuscarGenero"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Practica8_EntityFramework.Vistas"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    d:DesignHeight="450"
+    d:DesignWidth="600"
+    Background="White"
+    mc:Ignorable="d">
+    <Grid>
+        <Label
+            Margin="40,30,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Content="Nombre del género" />
+        <TextBox
+            x:Name="buscaTxt"
+            Width="180"
+            Height="22"
+            Margin="180,34,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top" />
+        <Button
+            x:Name="buscaBtn"
+            Width="80"
+            Height="25"
+            Margin="380,34,0,0"
+            HorizontalAlignment="Left"
+            VerticalAlignment="Top"
+            Click="buscaBtn_Click"
+            Content="Buscar" />
+
+        <DataGrid
+            x:Name="dgGenero"
+            Margin="20,80,20,20"
+            AutoGenerateColumns="False"
+            IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn
+                    Width="100"
+                    Binding="{Binding idgenero}"
+                    Header="ID" />
+                <DataGridTextColumn
+                    Width="350"
+                    Binding="{Binding nombre_genero}"
+                    Header="Nombre del Género" />
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</UserControl>

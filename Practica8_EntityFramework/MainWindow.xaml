@@ -1,0 +1,46 @@
+﻿<Window
+    x:Class="Practica8_EntityFramework.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:local="clr-namespace:Practica8_EntityFramework"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    Title="Mi Libreria"
+    Width="800"
+    Height="450"
+    mc:Ignorable="d">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top" FontSize="20">
+            <MenuItem Header="Libros">
+                <MenuItem Click="NuevoLibro_Click" Header="Nuevo" />
+                <MenuItem Click="MostrarLibros_Click" Header="Mostrar todos" />
+                <MenuItem Click="ConsultarLibro_Click" Header="Consultar libro" />
+            </MenuItem>
+            <MenuItem Header="_Editoriales">
+                <MenuItem
+                    x:Name="NuevaEdItm"
+                    Click="NuevaEdItm_Click"
+                    Header="_Nuevo" />
+                <MenuItem
+                    x:Name="MostrarEdItm"
+                    Click="MostrarEdItm_Click"
+                    Header="_Mostrar todos" />
+                <MenuItem
+                    x:Name="BuscaEditItm"
+                    Click="BuscaEditItm_Click"
+                    Header="Consultar editorial" />
+            </MenuItem>
+            <MenuItem Header="Géneros">
+                <MenuItem Click="NuevoGenero_Click" Header="Nuevo" />
+                <MenuItem Click="MostrarGeneros_Click" Header="Mostrar todos" />
+                <MenuItem Click="ConsultarGenero_Click" Header="Consultar género" />
+            </MenuItem>
+            <MenuItem Header="Autores">
+                <MenuItem Click="NuevoAutor_Click" Header="Nuevo" />
+                <MenuItem Click="MostrarAutores_Click" Header="Mostrar todos" />
+                <MenuItem Click="ConsultarAutor_Click" Header="Consultar autor(a)" />
+            </MenuItem>
+        </Menu>
+        <ContentControl x:Name="Contenido" />
+    </DockPanel>
+</Window>
